@@ -1,0 +1,14 @@
+APK NAME LOGO CHANGE PANEL
+
+COMPLETE REMAINING PROCESS
+
+LIB = ESP + AIM/BT + BYPASS
+
+ONLINE LIB = Loader
+
+
+MOD = libs folder offline /online 
+
+LOADER SRC
+
+LIKE AIM 50
